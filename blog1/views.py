@@ -69,3 +69,4 @@ def comment_list_create_view(request, post_id):
             serializer.save(author=request.user, post_id=post_id)
             return Response(serializer.data, status=status.HTTP_201_CREATED)
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
